@@ -24,6 +24,13 @@ A "path" is simply the location of a file on your computer. When running any pro
 * Go to the official **[Oracle JDK Download Page](https://www.oracle.com/java/technologies/downloads/)**.
 * Scroll down to the **Windows** section.
 
+* 
+*
+* <p align="center">
+  <img src="https://github.com/sahith008/java-setup-guide/blob/main/oracle-download%20(2).png?raw=true" width="48%" />
+  <img src="YOUR_INSTALLER_SETUP_LINK_HERE" width="48%" />
+</p>
+
 **Step B: Get the `.exe` Installer**
 * Under Windows, click to download the **`x64 Installer`** (this is the `.exe` file). 
 * *(Note: If your laptop uses an ARM chip, download the ARM64 installer, but most standard laptops use the x64 one).*

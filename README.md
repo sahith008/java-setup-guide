@@ -40,7 +40,7 @@ A "path" is simply the location of a file on your computer. When running any pro
 1. Double-click the downloaded `.exe` file.
 2. A window will pop up. Just keep clicking **"Next"** and leave all the default settings as they are.
 3. Click **"Install"** and wait for it to finish.
-4. **Important:** Before you click Finish, write down or copy the **installation path** shown on the screen (it will look something like `C:\Program Files\Java\jdk-21`). You will need this exact path in the next step.
+4. **Important:** Before you click Finish, write down or copy the **installation path** shown on the screen (it will look something like `C:\Program Files\Java\jdk-21`).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Set-up%20(2).png" width="75%" />

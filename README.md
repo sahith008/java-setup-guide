@@ -24,8 +24,6 @@ A "path" is simply the location of a file on your computer. When running any pro
 * Go to the official **[Oracle JDK Download Page](https://www.oracle.com/java/technologies/downloads/)**.
 * Scroll down to the **Windows** section.
 
-* 
-*
 * <p align="center">
   <img src="https://github.com/sahith008/java-setup-guide/blob/main/oracle-download%20(2).png?raw=true" width="48%" />
   <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/oracle-download.png" width="48%" />

@@ -44,10 +44,29 @@ A "path" is simply the location of a file on your computer. When running any pro
 3. Click **"Install"** and wait for it to finish.
 4. **Important:** Before you click Finish, write down or copy the **installation path** shown on the screen (it will look something like `C:\Program Files\Java\jdk-21`). You will need this exact path in the next step.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Set-up%20(2).png" width="75%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Set-up%20(3).png" width="75%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Set-up%20(4).png" width="75%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Set-up%20(1).png" width="75%" />
+</p>
+
 **Step D: How to check if it worked**
 1. Press the `Windows Key`, type **cmd**, and open the **Command Prompt**.
 2. Type `java -version` and press Enter.
 3. If you see a version number (like `java version "21.0.1"`), the installation was successful!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Version-check.png" width="65%" />
+</p>
 
 
 ## 2. Set Up VS Code Extension
@@ -61,18 +80,21 @@ A "path" is simply the location of a file on your computer. When running any pro
 5. Wait for it to finish installing. 
 
 *(Note: If VS Code asks for a JDK path later, and you see an "Invalid jdkhome" error, just click **"No"** and manually select your Java folder. VS Code will remember it!)*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/VS-code.png" width="65%" />
+</p>
 
 ## 3. Write and Run Your First Program (in VS Code)
 
 > **New to this?** Let's test if everything is working. We will write a simple program and run it directly inside VS Code.
 
 1. Open VS Code. Go to **File > Open Folder** and create/select an empty folder on your Desktop (e.g., `JavaPractice`).
-2. Create a new file and name it exactly `Hello.java`.
+2. Create a new file and name it exactly `Combinator.java`.
 3. Paste this code inside:
 ```java
-public class Hello {
+public class Combinator {
     public static void main(String[] args) {
-        System.out.println("Hello, Java!");
+        System.out.println("hello");
     }
 }
 ```
@@ -94,6 +116,9 @@ If you are in the wrong folder, the computer will give you an error because it c
 4. Type `java Combinator` and press Enter to run it. *(Notice there is no `.java` at the end here!)*
 
 You should see your program's output (like `hello`) printed on the screen!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/Program.png" width="65%" />
+</p>
 
 ---
 

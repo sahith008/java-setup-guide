@@ -28,7 +28,10 @@ A "path" is simply the location of a file on your computer. When running any pro
 *
 * <p align="center">
   <img src="https://github.com/sahith008/java-setup-guide/blob/main/oracle-download%20(2).png?raw=true" width="48%" />
-  <img src="YOUR_INSTALLER_SETUP_LINK_HERE" width="48%" />
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/oracle-download.png" width="48%" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sahith008/java-setup-guide/refs/heads/main/oracle-download%20(3).png" width="30%" />
 </p>
 
 **Step B: Get the `.exe` Installer**
